@@ -1,0 +1,7 @@
+README.md
+setup.py
+tercerrepositorio/__init__.py
+tercerrepositorio.egg-info/PKG-INFO
+tercerrepositorio.egg-info/SOURCES.txt
+tercerrepositorio.egg-info/dependency_links.txt
+tercerrepositorio.egg-info/top_level.txt
